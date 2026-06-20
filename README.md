@@ -1,5 +1,6 @@
 # MediAI – Intelligent Healthcare Assistant
 
+<<<<<<< HEAD
 MediAI is a premium, production-ready, full-stack AI-powered healthcare assistant designed for international AI hackathons. It leverages React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB Atlas, and the Google Gemini API to analyze symptoms, summarize medical laboratory reports, lookup drugs, and formulate personalized wellness plans.
 
 ---
@@ -98,3 +99,26 @@ Follow this walkthrough checklist to confirm the application operates correctly:
 ### Test 5: Administration Telemetry
 1. Click **Admin Panel** in the sidebar (visible only if you checked the admin box on registration).
 2. *How to know it works:* You will see pie charts illustrating user action distributions, registration trends charts, totals counters, and a live database log ledger listing recent user operations.
+=======
+## 🚀 Features
+- AI Chatbot for medical queries
+- Symptom Checker
+- Medicine explanation
+- Health advice system
+
+## 🛠 Tech Stack
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Gemini AI
+
+## 🎯 Problem
+People struggle to understand symptoms and basic medical terms.
+
+## 💡 Solution
+MediAI provides instant AI-based healthcare guidance.
+
+## ⚠️ Disclaimer
+Not a replacement for real doctors.
+>>>>>>> 8ebef1f87f56db08b9395b2df6c27b18e3b45c4c
